@@ -1,0 +1,5 @@
+fastapi==0.112.2
+pydantic==2.8.2
+mangum==0.17.0
+scikit-learn==1.5.2
+joblib==1.4.2
